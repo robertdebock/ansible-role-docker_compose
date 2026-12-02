@@ -4,6 +4,7 @@
 # A map to relate the Ansible architecture to the Docker Compose architecture.
 _docker_compose_architecture:
   x86_64: x86_64
+  s390x: s390x
   arm64: aarch64
   aarch64: aarch64
 docker_compose_architecture: "{{ _docker_compose_architecture[ansible_facts['architecture']] }}"
