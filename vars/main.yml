@@ -17,6 +17,7 @@ _docker_compose_installation_type:
     default: package
     "8": binary
     "9": binary
+    "10": binary  # EL 10 has no docker-compose package.
     "2023": binary  # Amazonlinux 2
 # Ubuntu's package is docker-compose 1.x (Python), which needs `distutils`, removed in Python 3.12.
 _docker_compose_installation_type_distribution:
